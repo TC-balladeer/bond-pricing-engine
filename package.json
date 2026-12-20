@@ -1,0 +1,13 @@
+{
+  "name": "bond-pricing-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone fixed-rate bond pricing, yield and interest-rate risk analytics",
+  "scripts": {
+    "test": "node tests.js",
+    "analyze": "node run.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

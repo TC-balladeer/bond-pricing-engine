@@ -1,0 +1,7 @@
+[
+  {"id":"PAR-5Y","description":"5-year semiannual par bond","face":100,"coupon":0.04,"settlement":"2026-12-20","maturity":"2031-12-20","frequency":2,"dayCount":"ACT/ACT","yield":0.04},
+  {"id":"GOV-7Y","description":"Illustrative government bond; premium","face":100,"coupon":0.045,"settlement":"2026-12-20","maturity":"2033-06-30","frequency":2,"dayCount":"ACT/ACT","yield":0.032},
+  {"id":"CORP-10Y","description":"Illustrative corporate bond; discount, accrued","face":100,"coupon":0.035,"settlement":"2026-12-20","maturity":"2036-09-15","frequency":2,"dayCount":"30E/360","yield":0.052},
+  {"id":"ZERO-3Y","description":"Zero-coupon bullet","face":100,"coupon":0,"settlement":"2026-12-20","maturity":"2029-12-20","frequency":1,"dayCount":"ACT/ACT","yield":0.038},
+  {"id":"NEG-2Y","description":"Negative-yield edge case","face":100,"coupon":0.005,"settlement":"2026-12-20","maturity":"2028-12-20","frequency":1,"dayCount":"ACT/ACT","yield":-0.002}
+]

@@ -1,0 +1,18 @@
+PASS Par coupon equals nominal yield
+PASS Independent annual closed form
+PASS Zero coupon price and duration
+PASS Premium bond above par, discount below par
+PASS All YTM round trips, including negative yields
+PASS Clean + accrued = dirty; PV contributions reconcile
+PASS Coupon-date settlement excludes paid cash flow
+PASS 30E/360 mid-period accrual
+PASS ACT/ACT coupon fraction uses actual days
+PASS Month-end coupon schedule
+PASS Monotonicity and DV01 by centered reprice
+PASS Analytic convexity matches second derivative
+PASS Convexity improves small-shock P&L approximation
+PASS Flat continuous curve independent zero formula
+PASS Curve z-spread recovers supplied spread
+PASS Key-rate DV01 sum approximates parallel curve DV01
+PASS Invalid terms and price rejected
+17 tests passed.

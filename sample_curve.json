@@ -1,0 +1,9 @@
+[
+  {"years":0.25,"rate":0.025},
+  {"years":1,"rate":0.026},
+  {"years":2,"rate":0.028},
+  {"years":5,"rate":0.031},
+  {"years":10,"rate":0.034},
+  {"years":20,"rate":0.036},
+  {"years":30,"rate":0.037}
+]
