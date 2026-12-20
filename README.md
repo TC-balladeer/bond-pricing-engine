@@ -1,5 +1,5 @@
 # Bond Pricing & Interest Rate Risk Engine
-**Taha Chouk | Quantitative Finance Lab – Project 01**
+**Taha Chouk | Quantitative Finance Lab - Project 01**
 
 A **Python 3.12** fixed-income analytics engine with date-aware cash flows, yield-to-maturity, duration, convexity, DV01, zero-curve valuation, z-spreads and key-rate risk. Includes official auction data, reproducible CSV/JSON outputs and Matplotlib figures.
 
@@ -51,12 +51,17 @@ print(ytm(instrument, instrument["reportedCleanPrice"]))
 print(shock(instrument, instrument["yield"], 100)["actualPnL"])
 ```
 
+## Interactive desktop calculator
+
+Launch with `py -3.12 dashboard.py` (Windows) or `python3 dashboard.py` (macOS/Linux). The native Tkinter/Matplotlib interface allows selecting example instruments, changing parameters, repricing, and visualizing sensitivities. No browser or JavaScript is needed. The numerical engine and batch figures were tested; the desktop GUI was import-checked but not interactively QA-tested.
+
 ## Repository guide
 
 | File | Purpose |
 |---|---|
 | `bond.py` | Python valuation and risk functions |
 | `run.py` | Batch analysis, market validation and Matplotlib chart generation |
+| `dashboard.py` | Native Python interactive calculator |
 | `test_bond.py` | 17 numerical/analytic checks and 3 real-auction checks |
 | `market_data/` | Official auction observations |
 | `sample_bonds.json`, `sample_curve.json` | Controlled illustrative assumptions |
@@ -66,4 +71,5 @@ print(shock(instrument, instrument["yield"], 100)["actualPnL"])
 
 ## Scope
 Regular fixed-rate bonds only; no irregular first/last coupons, callable instruments, default or liquidity modeling. The sample zero curve is synthetic. Rate shocks are hypothetical sensitivities, never realized trading outcomes. Earlier browser/JavaScript versions remain in Git history; Python is the canonical implementation.
+
 
