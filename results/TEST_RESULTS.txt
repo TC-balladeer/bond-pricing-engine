@@ -1,18 +1,26 @@
-PASS Par coupon equals nominal yield
-PASS Independent annual closed form
-PASS Zero coupon price and duration
-PASS Premium bond above par, discount below par
-PASS All YTM round trips, including negative yields
-PASS Clean + accrued = dirty; PV contributions reconcile
-PASS Coupon-date settlement excludes paid cash flow
-PASS 30E/360 mid-period accrual
-PASS ACT/ACT coupon fraction uses actual days
-PASS Month-end coupon schedule
-PASS Monotonicity and DV01 by centered reprice
-PASS Analytic convexity matches second derivative
-PASS Convexity improves small-shock P&L approximation
-PASS Flat continuous curve independent zero formula
-PASS Curve z-spread recovers supplied spread
-PASS Key-rate DV01 sum approximates parallel curve DV01
-PASS Invalid terms and price rejected
-17 tests passed.
+test_30e360 (test_bond.BondTests.test_30e360) ... ok
+test_actact (test_bond.BondTests.test_actact) ... ok
+test_annual_formula (test_bond.BondTests.test_annual_formula) ... ok
+test_auction_912810UM8 (test_bond.BondTests.test_auction_912810UM8) ... ok
+test_auction_91282CNT4 (test_bond.BondTests.test_auction_91282CNT4) ... ok
+test_auction_91282CNX5 (test_bond.BondTests.test_auction_91282CNX5) ... ok
+test_convexity (test_bond.BondTests.test_convexity) ... ok
+test_coupon_date (test_bond.BondTests.test_coupon_date) ... ok
+test_dv01 (test_bond.BondTests.test_dv01) ... ok
+test_flat_curve (test_bond.BondTests.test_flat_curve) ... ok
+test_invalid (test_bond.BondTests.test_invalid) ... ok
+test_key_rate (test_bond.BondTests.test_key_rate) ... ok
+test_month_end (test_bond.BondTests.test_month_end) ... ok
+test_par (test_bond.BondTests.test_par) ... ok
+test_premium_discount (test_bond.BondTests.test_premium_discount) ... ok
+test_reconciliation (test_bond.BondTests.test_reconciliation) ... ok
+test_shock (test_bond.BondTests.test_shock) ... ok
+test_spread (test_bond.BondTests.test_spread) ... ok
+test_ytm (test_bond.BondTests.test_ytm) ... ok
+test_zero_coupon (test_bond.BondTests.test_zero_coupon) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.071s
+
+OK
+

@@ -4,7 +4,7 @@ This supplement benchmarks the existing engine against three authentic public au
 
 ## Reproduce
 
-Run `node market_trial.js` (or `npm run market`). Supply a different JSON path as the first argument to analyze comparable actual auction records. The engine converts official accrued interest per $1,000 into per $100, discounts regular coupon cash flows using the actual issue/settlement date and reported high yield, then compares model price and accrued interest independently against the official published values. Derived risk metrics and hypothetical shocks are separate from the observed data.
+Run `py -3.12 run.py` (or `python3 run.py` on macOS/Linux). Modify the input JSON using the documented schema to analyze comparable auction records. The engine converts official accrued interest per $1,000 into per $100, discounts regular coupon cash flows using the actual issue/settlement date and reported high yield, then compares model price and accrued interest independently against the official published values. Derived risk metrics and hypothetical shocks are separate from the observed data.
 
 ## Results: USD per 100 face
 
@@ -24,3 +24,5 @@ The measured modified durations are 4.5270, 8.0773 and 15.8319 years. They incre
 - [30-year bond — August 7, 2025](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20250807_3.pdf)
 
 Limitations: auction price is mechanically related to reported auction yield, so this is a pricing-convention/numerical benchmark rather than an independent market-forecast test. It is not a live or time-series backtest. The illustrative zero curve in the original sample remains synthetic; the actual auction trial does not use it to imply observed z-spreads.
+
+

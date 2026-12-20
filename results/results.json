@@ -1,5 +1,5 @@
 {
-  "provenance": "All bond terms and zero curve are synthetic scenarios, not traded instruments or live quotes.",
+  "provenance": "Illustrative bond and zero curve inputs",
   "summary": [
     {
       "id": "PAR-5Y",
@@ -8,17 +8,17 @@
       "day_count": "ACT/ACT",
       "settlement": "2026-12-20",
       "maturity": "2031-12-20",
-      "coupon_pct": 4,
-      "yield_pct": 4,
+      "coupon_pct": 4.0,
+      "yield_pct": 4.0,
       "dirty": 99.99999999999999,
-      "accrued": 0,
+      "accrued": 0.0,
       "clean": 99.99999999999999,
-      "ytm_recovered_pct": 4.000000000036126,
+      "ytm_recovered_pct": 4.00000000000202,
       "macaulay_years": 4.58111835318354,
       "modified_years": 4.491292503121118,
       "convexity": 23.49886538273353,
       "dv01_per_face": 0.04491292730033791,
-      "illustrative_curve_zspread_bps": 87.55392467719503
+      "illustrative_curve_zspread_bps": 87.5539246817425
     },
     {
       "id": "GOV-7Y",
@@ -32,12 +32,12 @@
       "dirty": 109.7205491493938,
       "accrued": 2.1154891304347827,
       "clean": 107.60506001895902,
-      "ytm_recovered_pct": 3.2000000000841746,
+      "ytm_recovered_pct": 3.2000000000159625,
       "macaulay_years": 5.653978573736141,
       "modified_years": 5.5649395410788784,
       "convexity": 36.848761533185495,
       "dv01_per_face": 0.06105882712695632,
-      "illustrative_curve_zspread_bps": 0.6582359492313117
+      "illustrative_curve_zspread_bps": 0.6582359515050484
     },
     {
       "id": "CORP-10Y",
@@ -51,11 +51,11 @@
       "dirty": 88.05839777797522,
       "accrued": 0.9236111111111113,
       "clean": 87.1347866668641,
-      "ytm_recovered_pct": 5.200000000100475,
+      "ytm_recovered_pct": 5.199999999998157,
       "macaulay_years": 8.126287571913387,
       "modified_years": 7.920358257225524,
       "convexity": 74.46817911418965,
-      "dv01_per_face": 0.06974541689923797,
+      "dv01_per_face": 0.06974541689923086,
       "illustrative_curve_zspread_bps": 178.4213829523651
     },
     {
@@ -68,14 +68,14 @@
       "coupon_pct": 0,
       "yield_pct": 3.8,
       "dirty": 89.414497347569,
-      "accrued": 0,
+      "accrued": 0.0,
       "clean": 89.414497347569,
-      "ytm_recovered_pct": 3.8000000001057717,
-      "macaulay_years": 3,
+      "ytm_recovered_pct": 3.800000000014822,
+      "macaulay_years": 3.0,
       "modified_years": 2.8901734104046244,
       "convexity": 11.137469789613196,
       "dv01_per_face": 0.025842341073357034,
-      "illustrative_curve_zspread_bps": 82.59016016381793
+      "illustrative_curve_zspread_bps": 82.59016017291287
     },
     {
       "id": "NEG-2Y",
@@ -87,14 +87,14 @@
       "coupon_pct": 0.5,
       "yield_pct": -0.2,
       "dirty": 101.40421122806735,
-      "accrued": 0,
+      "accrued": 0.0,
       "clean": 101.40421122806735,
-      "ytm_recovered_pct": -0.20000000035421986,
+      "ytm_recovered_pct": -0.19999999999042198,
       "macaulay_years": 1.995059357023337,
       "modified_years": 1.9990574719672716,
       "convexity": 6.004230332502026,
       "dv01_per_face": 0.020271285020989183,
-      "illustrative_curve_zspread_bps": -299.9705261026975
+      "illustrative_curve_zspread_bps": -299.97052607541264
     }
   ],
   "shocks": [
@@ -102,23 +102,23 @@
       "id": "PAR-5Y",
       "bps": -200,
       "shockedYield": 0.02,
-      "clean": 109.47130453070166,
-      "dirty": 109.47130453070166,
-      "actualPnL": 9.471304530701673,
+      "clean": 109.47130453070167,
+      "dirty": 109.47130453070167,
+      "actualPnL": 9.471304530701687,
       "durationPnL": 8.982585006242234,
       "durationConvexityPnL": 9.452562313896903,
-      "approxError": -0.018742216804769285
+      "approxError": -0.018742216804783496
     },
     {
       "id": "PAR-5Y",
       "bps": -100,
       "shockedYield": 0.03,
-      "clean": 104.61109227592732,
-      "dirty": 104.61109227592732,
-      "actualPnL": 4.611092275927334,
+      "clean": 104.6110922759273,
+      "dirty": 104.6110922759273,
+      "actualPnL": 4.611092275927319,
       "durationPnL": 4.491292503121117,
       "durationConvexityPnL": 4.608786830034784,
-      "approxError": -0.0023054458925493293
+      "approxError": -0.0023054458925351184
     },
     {
       "id": "PAR-5Y",
@@ -140,7 +140,7 @@
       "actualPnL": 1.1302021167598753,
       "durationPnL": 1.1228231257802792,
       "durationConvexityPnL": 1.1301665212123835,
-      "approxError": -0.000035595547491773516
+      "approxError": -3.5595547491773516e-05
     },
     {
       "id": "PAR-5Y",
@@ -148,10 +148,10 @@
       "shockedYield": 0.04,
       "clean": 99.99999999999999,
       "dirty": 99.99999999999999,
-      "actualPnL": 0,
-      "durationPnL": 0,
-      "durationConvexityPnL": 0,
-      "approxError": 0
+      "actualPnL": 0.0,
+      "durationPnL": -0.0,
+      "durationConvexityPnL": 0.0,
+      "approxError": 0.0
     },
     {
       "id": "PAR-5Y",
@@ -162,18 +162,18 @@
       "actualPnL": -1.1155150460306942,
       "durationPnL": -1.1228231257802792,
       "durationConvexityPnL": -1.115479730348175,
-      "approxError": 0.00003531568251924355
+      "approxError": 3.531568251924355e-05
     },
     {
       "id": "PAR-5Y",
       "bps": 50,
       "shockedYield": 0.045,
-      "clean": 97.7834459127829,
-      "dirty": 97.7834459127829,
-      "actualPnL": -2.216554087217091,
+      "clean": 97.78344591278288,
+      "dirty": 97.78344591278288,
+      "actualPnL": -2.216554087217105,
       "durationPnL": -2.2456462515605584,
       "durationConvexityPnL": -2.2162726698321413,
-      "approxError": 0.0002814173849494672
+      "approxError": 0.0002814173849636781
     },
     {
       "id": "PAR-5Y",
@@ -234,12 +234,12 @@
       "id": "GOV-7Y",
       "bps": -25,
       "shockedYield": 0.029500000000000002,
-      "clean": 109.14424184223057,
-      "dirty": 111.25973097266535,
-      "actualPnL": 1.539181823271548,
+      "clean": 109.14424184223056,
+      "dirty": 111.25973097266534,
+      "actualPnL": 1.5391818232715337,
       "durationPnL": 1.5264705560758753,
       "durationConvexityPnL": 1.539105138422426,
-      "approxError": -0.00007668484912204399
+      "approxError": -7.668484910783313e-05
     },
     {
       "id": "GOV-7Y",
@@ -247,10 +247,10 @@
       "shockedYield": 0.032,
       "clean": 107.60506001895902,
       "dirty": 109.7205491493938,
-      "actualPnL": 0,
-      "durationPnL": 0,
-      "durationConvexityPnL": 0,
-      "approxError": 0
+      "actualPnL": 0.0,
+      "durationPnL": -0.0,
+      "durationConvexityPnL": 0.0,
+      "approxError": 0.0
     },
     {
       "id": "GOV-7Y",
@@ -261,7 +261,7 @@
       "actualPnL": -1.5139119147444262,
       "durationPnL": -1.5264705560758753,
       "durationConvexityPnL": -1.5138359737293248,
-      "approxError": 0.00007594101510144391
+      "approxError": 7.594101510144391e-05
     },
     {
       "id": "GOV-7Y",
@@ -278,23 +278,23 @@
       "id": "GOV-7Y",
       "bps": 100,
       "shockedYield": 0.042,
-      "clean": 101.6965408315244,
-      "dirty": 103.81202996195918,
-      "actualPnL": -5.908519187434621,
+      "clean": 101.69654083152442,
+      "dirty": 103.8120299619592,
+      "actualPnL": -5.908519187434607,
       "durationPnL": -6.105882224303501,
       "durationConvexityPnL": -5.903728906758693,
-      "approxError": 0.004790280675927683
+      "approxError": 0.004790280675913472
     },
     {
       "id": "GOV-7Y",
       "bps": 200,
       "shockedYield": 0.052000000000000005,
-      "clean": 96.16431151452298,
-      "dirty": 98.27980064495776,
-      "actualPnL": -11.440748504436044,
+      "clean": 96.16431151452299,
+      "dirty": 98.27980064495777,
+      "actualPnL": -11.44074850443603,
       "durationPnL": -12.211764448607003,
       "durationConvexityPnL": -11.403151178427768,
-      "approxError": 0.037597326008276255
+      "approxError": 0.037597326008262044
     },
     {
       "id": "CORP-10Y",
@@ -311,12 +311,12 @@
       "id": "CORP-10Y",
       "bps": -100,
       "shockedYield": 0.041999999999999996,
-      "clean": 94.44861361217971,
-      "dirty": 95.37222472329083,
-      "actualPnL": 7.313826945315611,
+      "clean": 94.44861361217973,
+      "dirty": 95.37222472329084,
+      "actualPnL": 7.3138269453156255,
       "durationPnL": 6.974540579588357,
       "durationConvexityPnL": 7.302418006500298,
-      "approxError": -0.011408938815312908
+      "approxError": -0.011408938815327119
     },
     {
       "id": "CORP-10Y",
@@ -346,10 +346,10 @@
       "shockedYield": 0.052,
       "clean": 87.1347866668641,
       "dirty": 88.05839777797522,
-      "actualPnL": 0,
-      "durationPnL": 0,
-      "durationConvexityPnL": 0,
-      "approxError": 0
+      "actualPnL": 0.0,
+      "durationPnL": -0.0,
+      "durationConvexityPnL": 0.0,
+      "approxError": 0.0
     },
     {
       "id": "CORP-10Y",
@@ -366,45 +366,45 @@
       "id": "CORP-10Y",
       "bps": 50,
       "shockedYield": 0.056999999999999995,
-      "clean": 83.72811627273225,
-      "dirty": 84.65172738384337,
-      "actualPnL": -3.406670394131851,
+      "clean": 83.72811627273224,
+      "dirty": 84.65172738384335,
+      "actualPnL": -3.406670394131865,
       "durationPnL": -3.4872702897941785,
       "durationConvexityPnL": -3.405300933066193,
-      "approxError": 0.0013694610656576067
+      "approxError": 0.0013694610656718176
     },
     {
       "id": "CORP-10Y",
       "bps": 100,
       "shockedYield": 0.062,
-      "clean": 80.47731221866604,
-      "dirty": 81.40092332977716,
-      "actualPnL": -6.657474448198059,
+      "clean": 80.47731221866606,
+      "dirty": 81.40092332977717,
+      "actualPnL": -6.657474448198045,
       "durationPnL": -6.974540579588357,
       "durationConvexityPnL": -6.646663152676416,
-      "approxError": 0.01081129552164306
+      "approxError": 0.01081129552162885
     },
     {
       "id": "CORP-10Y",
       "bps": 200,
       "shockedYield": 0.072,
-      "clean": 74.41295944433233,
-      "dirty": 75.33657055544344,
-      "actualPnL": -12.721827222531772,
+      "clean": 74.41295944433234,
+      "dirty": 75.33657055544346,
+      "actualPnL": -12.721827222531758,
       "durationPnL": -13.949081159176714,
       "durationConvexityPnL": -12.63757145152895,
-      "approxError": 0.08425577100282133
+      "approxError": 0.08425577100280712
     },
     {
       "id": "ZERO-3Y",
       "bps": -200,
       "shockedYield": 0.018,
-      "clean": 94.78872158898595,
-      "dirty": 94.78872158898595,
-      "actualPnL": 5.374224241416954,
+      "clean": 94.78872158898596,
+      "dirty": 94.78872158898596,
+      "actualPnL": 5.374224241416968,
       "durationPnL": 5.168468054772775,
       "durationConvexityPnL": 5.3676383073651746,
-      "approxError": -0.0065859340517793186
+      "approxError": -0.006585934051793529
     },
     {
       "id": "ZERO-3Y",
@@ -437,7 +437,7 @@
       "actualPnL": 0.6491830794394957,
       "durationPnL": 0.6460585068465968,
       "durationConvexityPnL": 0.6491705420433531,
-      "approxError": -0.000012537396142597856
+      "approxError": -1.2537396142597856e-05
     },
     {
       "id": "ZERO-3Y",
@@ -445,10 +445,10 @@
       "shockedYield": 0.038,
       "clean": 89.414497347569,
       "dirty": 89.414497347569,
-      "actualPnL": 0,
-      "durationPnL": 0,
-      "durationConvexityPnL": 0,
-      "approxError": 0
+      "actualPnL": 0.0,
+      "durationPnL": -0.0,
+      "durationConvexityPnL": 0.0,
+      "approxError": 0.0
     },
     {
       "id": "ZERO-3Y",
@@ -459,7 +459,7 @@
       "actualPnL": -0.6429589187840747,
       "durationPnL": -0.6460585068465968,
       "durationConvexityPnL": -0.6429464716498405,
-      "approxError": 0.000012447134234205848
+      "approxError": 1.2447134234205848e-05
     },
     {
       "id": "ZERO-3Y",
@@ -470,7 +470,7 @@
       "actualPnL": -1.279768092561369,
       "durationPnL": -1.2921170136931937,
       "durationConvexityPnL": -1.2796688729061687,
-      "approxError": 0.00009921965520032217
+      "approxError": 9.921965520032217e-05
     },
     {
       "id": "ZERO-3Y",
@@ -525,7 +525,7 @@
       "actualPnL": 1.0212260473621768,
       "durationPnL": 1.0135642307220778,
       "durationConvexityPnL": 1.0211749087333153,
-      "approxError": -0.00005113862886152454
+      "approxError": -5.113862886152454e-05
     },
     {
       "id": "NEG-2Y",
@@ -536,7 +536,7 @@
       "actualPnL": 0.5086911571260657,
       "durationPnL": 0.5067821153610389,
       "durationConvexityPnL": 0.5086847848638483,
-      "approxError": -0.000006372262217446689
+      "approxError": -6.372262217446689e-06
     },
     {
       "id": "NEG-2Y",
@@ -544,10 +544,10 @@
       "shockedYield": -0.002,
       "clean": 101.40421122806735,
       "dirty": 101.40421122806735,
-      "actualPnL": 0,
-      "durationPnL": 0,
-      "durationConvexityPnL": 0,
-      "approxError": 0
+      "actualPnL": 0.0,
+      "durationPnL": -0.0,
+      "durationConvexityPnL": 0.0,
+      "approxError": 0.0
     },
     {
       "id": "NEG-2Y",
@@ -558,7 +558,7 @@
       "actualPnL": -0.5048857783484237,
       "durationPnL": -0.5067821153610389,
       "durationConvexityPnL": -0.5048794458582295,
-      "approxError": 0.000006332490194216334
+      "approxError": 6.332490194216334e-06
     },
     {
       "id": "NEG-2Y",
@@ -569,7 +569,7 @@
       "actualPnL": -1.0060040549704752,
       "durationPnL": -1.0135642307220778,
       "durationConvexityPnL": -1.0059535527108403,
-      "approxError": 0.00005050225963487698
+      "approxError": 5.050225963487698e-05
     },
     {
       "id": "NEG-2Y",
@@ -598,120 +598,120 @@
     {
       "id": "PAR-5Y",
       "date": "2027-06-20",
-      "periods": 1,
+      "periods": 1.0,
       "years": 0.5,
       "actualYears": 0.4986301369863014,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.9803921568627451,
       "pv": 1.9607843137254901
     },
     {
       "id": "PAR-5Y",
       "date": "2027-12-20",
-      "periods": 2,
-      "years": 1,
-      "actualYears": 1,
-      "coupon": 2,
+      "periods": 2.0,
+      "years": 1.0,
+      "actualYears": 1.0,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.9611687812379853,
       "pv": 1.9223375624759707
     },
     {
       "id": "PAR-5Y",
       "date": "2028-06-20",
-      "periods": 3,
+      "periods": 3.0,
       "years": 1.5,
       "actualYears": 1.5013698630136987,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.9423223345470445,
       "pv": 1.884644669094089
     },
     {
       "id": "PAR-5Y",
       "date": "2028-12-20",
-      "periods": 4,
-      "years": 2,
+      "periods": 4.0,
+      "years": 2.0,
       "actualYears": 2.0027397260273974,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
-      "discountFactor": 0.9238454260265141,
-      "pv": 1.8476908520530282
+      "amount": 2.0,
+      "discountFactor": 0.9238454260265142,
+      "pv": 1.8476908520530284
     },
     {
       "id": "PAR-5Y",
       "date": "2029-06-20",
-      "periods": 5,
+      "periods": 5.0,
       "years": 2.5,
       "actualYears": 2.5013698630136987,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.9057308098299158,
       "pv": 1.8114616196598317
     },
     {
       "id": "PAR-5Y",
       "date": "2029-12-20",
-      "periods": 6,
-      "years": 3,
+      "periods": 6.0,
+      "years": 3.0,
       "actualYears": 3.0027397260273974,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.887971382186192,
       "pv": 1.775942764372384
     },
     {
       "id": "PAR-5Y",
       "date": "2030-06-20",
-      "periods": 7,
+      "periods": 7.0,
       "years": 3.5,
       "actualYears": 3.5013698630136987,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.8705601786139137,
       "pv": 1.7411203572278273
     },
     {
       "id": "PAR-5Y",
       "date": "2030-12-20",
-      "periods": 8,
-      "years": 4,
+      "periods": 8.0,
+      "years": 4.0,
       "actualYears": 4.002739726027397,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.8534903711901114,
       "pv": 1.7069807423802228
     },
     {
       "id": "PAR-5Y",
       "date": "2031-06-20",
-      "periods": 9,
+      "periods": 9.0,
       "years": 4.5,
       "actualYears": 4.501369863013698,
-      "coupon": 2,
+      "coupon": 2.0,
       "principal": 0,
-      "amount": 2,
+      "amount": 2.0,
       "discountFactor": 0.8367552658726582,
       "pv": 1.6735105317453165
     },
     {
       "id": "PAR-5Y",
       "date": "2031-12-20",
-      "periods": 10,
-      "years": 5,
+      "periods": 10.0,
+      "years": 5.0,
       "actualYears": 5.002739726027397,
-      "coupon": 2,
-      "principal": 100,
-      "amount": 102,
+      "coupon": 2.0,
+      "principal": 100.0,
+      "amount": 102.0,
       "discountFactor": 0.8203482998751551,
       "pv": 83.67552658726582
     },
@@ -796,8 +796,8 @@
       "coupon": 2.25,
       "principal": 0,
       "amount": 2.25,
-      "discountFactor": 0.9082922915766589,
-      "pv": 2.0436576560474826
+      "discountFactor": 0.9082922915766588,
+      "pv": 2.043657656047482
     },
     {
       "id": "GOV-7Y",
@@ -878,7 +878,7 @@
       "years": 6.529891304347826,
       "actualYears": 6.531506849315068,
       "coupon": 2.25,
-      "principal": 100,
+      "principal": 100.0,
       "amount": 102.25,
       "discountFactor": 0.8127737574727099,
       "pv": 83.10611670158458
@@ -904,8 +904,8 @@
       "coupon": 1.7500000000000002,
       "principal": 0,
       "amount": 1.7500000000000002,
-      "discountFactor": 0.9629164537696937,
-      "pv": 1.6851037940969642
+      "discountFactor": 0.9629164537696936,
+      "pv": 1.685103794096964
     },
     {
       "id": "CORP-10Y",
@@ -976,7 +976,7 @@
       "coupon": 1.7500000000000002,
       "principal": 0,
       "amount": 1.7500000000000002,
-      "discountFactor": 0.825475984880921,
+      "discountFactor": 0.8254759848809211,
       "pv": 1.444582973541612
     },
     {
@@ -1036,8 +1036,8 @@
       "coupon": 1.7500000000000002,
       "principal": 0,
       "amount": 1.7500000000000002,
-      "discountFactor": 0.7260518547794328,
-      "pv": 1.2705907458640076
+      "discountFactor": 0.7260518547794327,
+      "pv": 1.2705907458640073
     },
     {
       "id": "CORP-10Y",
@@ -1118,7 +1118,7 @@
       "years": 9.73611111111111,
       "actualYears": 9.745205479452055,
       "coupon": 1.7500000000000002,
-      "principal": 100,
+      "principal": 100.0,
       "amount": 101.75,
       "discountFactor": 0.6066470831441653,
       "pv": 61.726340709918816
@@ -1126,45 +1126,45 @@
     {
       "id": "ZERO-3Y",
       "date": "2027-12-20",
-      "periods": 1,
-      "years": 1,
-      "actualYears": 1,
-      "coupon": 0,
+      "periods": 1.0,
+      "years": 1.0,
+      "actualYears": 1.0,
+      "coupon": 0.0,
       "principal": 0,
-      "amount": 0,
+      "amount": 0.0,
       "discountFactor": 0.9633911368015414,
-      "pv": 0
+      "pv": 0.0
     },
     {
       "id": "ZERO-3Y",
       "date": "2028-12-20",
-      "periods": 2,
-      "years": 2,
+      "periods": 2.0,
+      "years": 2.0,
       "actualYears": 2.0027397260273974,
-      "coupon": 0,
+      "coupon": 0.0,
       "principal": 0,
-      "amount": 0,
+      "amount": 0.0,
       "discountFactor": 0.9281224824677663,
-      "pv": 0
+      "pv": 0.0
     },
     {
       "id": "ZERO-3Y",
       "date": "2029-12-20",
-      "periods": 3,
-      "years": 3,
+      "periods": 3.0,
+      "years": 3.0,
       "actualYears": 3.0027397260273974,
-      "coupon": 0,
-      "principal": 100,
-      "amount": 100,
+      "coupon": 0.0,
+      "principal": 100.0,
+      "amount": 100.0,
       "discountFactor": 0.89414497347569,
       "pv": 89.414497347569
     },
     {
       "id": "NEG-2Y",
       "date": "2027-12-20",
-      "periods": 1,
-      "years": 1,
-      "actualYears": 1,
+      "periods": 1.0,
+      "years": 1.0,
+      "actualYears": 1.0,
       "coupon": 0.5,
       "principal": 0,
       "amount": 0.5,
@@ -1174,11 +1174,11 @@
     {
       "id": "NEG-2Y",
       "date": "2028-12-20",
-      "periods": 2,
-      "years": 2,
+      "periods": 2.0,
+      "years": 2.0,
       "actualYears": 2.0027397260273974,
       "coupon": 0.5,
-      "principal": 100,
+      "principal": 100.0,
       "amount": 100.5,
       "discountFactor": 1.0040120320801924,
       "pv": 100.90320922405934
@@ -1188,177 +1188,177 @@
     {
       "id": "PAR-5Y",
       "tenor": 0.25,
-      "dv01": 0.00006554263301694618
+      "dv01": 6.554263301694618e-05
     },
     {
       "id": "PAR-5Y",
-      "tenor": 1,
-      "dv01": 0.0003675704410710523
+      "tenor": 1.0,
+      "dv01": 0.0003675704410639469
     },
     {
       "id": "PAR-5Y",
-      "tenor": 2,
-      "dv01": 0.0019102466756919512
+      "tenor": 2.0,
+      "dv01": 0.0019102466756990566
     },
     {
       "id": "PAR-5Y",
-      "tenor": 5,
-      "dv01": 0.04345038781126931
+      "tenor": 5.0,
+      "dv01": 0.04345038781116983
     },
     {
       "id": "PAR-5Y",
-      "tenor": 10,
-      "dv01": 0.00002291746619675905
+      "tenor": 10.0,
+      "dv01": 2.291746619675905e-05
     },
     {
       "id": "PAR-5Y",
-      "tenor": 20,
-      "dv01": 0
+      "tenor": 20.0,
+      "dv01": 0.0
     },
     {
       "id": "PAR-5Y",
-      "tenor": 30,
-      "dv01": 0
+      "tenor": 30.0,
+      "dv01": 0.0
     },
     {
       "id": "GOV-7Y",
       "tenor": 0.25,
-      "dv01": 0.00008057843924547115
+      "dv01": 8.057843925257657e-05
     },
     {
       "id": "GOV-7Y",
-      "tenor": 1,
+      "tenor": 1.0,
       "dv01": 0.00041731428313340757
     },
     {
       "id": "GOV-7Y",
-      "tenor": 2,
+      "tenor": 2.0,
       "dv01": 0.002203406230677274
     },
     {
       "id": "GOV-7Y",
-      "tenor": 5,
-      "dv01": 0.042350435532185315
+      "tenor": 5.0,
+      "dv01": 0.04235043553212137
     },
     {
       "id": "GOV-7Y",
-      "tenor": 10,
-      "dv01": 0.01694950572746734
+      "tenor": 10.0,
+      "dv01": 0.016949505727431813
     },
     {
       "id": "GOV-7Y",
-      "tenor": 20,
-      "dv01": 0
+      "tenor": 20.0,
+      "dv01": 0.0
     },
     {
       "id": "GOV-7Y",
-      "tenor": 30,
-      "dv01": 0
+      "tenor": 30.0,
+      "dv01": 0.0
     },
     {
       "id": "CORP-10Y",
       "tenor": 0.25,
-      "dv01": 0.00008415088809954341
+      "dv01": 8.415088809954341e-05
     },
     {
       "id": "CORP-10Y",
-      "tenor": 1,
+      "tenor": 1.0,
       "dv01": 0.0003108132973537181
     },
     {
       "id": "CORP-10Y",
-      "tenor": 2,
+      "tenor": 2.0,
       "dv01": 0.0016268425627714578
     },
     {
       "id": "CORP-10Y",
-      "tenor": 5,
-      "dv01": 0.008861028146064598
+      "tenor": 5.0,
+      "dv01": 0.008861028146057492
     },
     {
       "id": "CORP-10Y",
-      "tenor": 10,
-      "dv01": 0.060601030669324985
+      "tenor": 10.0,
+      "dv01": 0.060601030669310774
     },
     {
       "id": "CORP-10Y",
-      "tenor": 20,
-      "dv01": 0
+      "tenor": 20.0,
+      "dv01": 0.0
     },
     {
       "id": "CORP-10Y",
-      "tenor": 30,
-      "dv01": 0
+      "tenor": 30.0,
+      "dv01": 0.0
     },
     {
       "id": "ZERO-3Y",
       "tenor": 0.25,
-      "dv01": 0
+      "dv01": 0.0
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 1,
-      "dv01": 0
+      "tenor": 1.0,
+      "dv01": 0.0
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 2,
-      "dv01": 0.017874711509278995
+      "tenor": 2.0,
+      "dv01": 0.017874711509229257
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 5,
-      "dv01": 0.008974134951721169
+      "tenor": 5.0,
+      "dv01": 0.008974134951699853
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 10,
-      "dv01": 0
+      "tenor": 10.0,
+      "dv01": 0.0
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 20,
-      "dv01": 0
+      "tenor": 20.0,
+      "dv01": 0.0
     },
     {
       "id": "ZERO-3Y",
-      "tenor": 30,
-      "dv01": 0
+      "tenor": 30.0,
+      "dv01": 0.0
     },
     {
       "id": "NEG-2Y",
       "tenor": 0.25,
-      "dv01": 0
+      "dv01": 0.0
     },
     {
       "id": "NEG-2Y",
-      "tenor": 1,
-      "dv01": 0.0000502002526516776
+      "tenor": 1.0,
+      "dv01": 5.020025265878303e-05
     },
     {
       "id": "NEG-2Y",
-      "tenor": 2,
-      "dv01": 0.020189631442811162
+      "tenor": 2.0,
+      "dv01": 0.020189631442697475
     },
     {
       "id": "NEG-2Y",
-      "tenor": 5,
-      "dv01": 0.00001845487323492989
+      "tenor": 5.0,
+      "dv01": 1.8454873220719037e-05
     },
     {
       "id": "NEG-2Y",
-      "tenor": 10,
-      "dv01": 0
+      "tenor": 10.0,
+      "dv01": 0.0
     },
     {
       "id": "NEG-2Y",
-      "tenor": 20,
-      "dv01": 0
+      "tenor": 20.0,
+      "dv01": 0.0
     },
     {
       "id": "NEG-2Y",
-      "tenor": 30,
-      "dv01": 0
+      "tenor": 30.0,
+      "dv01": 0.0
     }
   ]
 }

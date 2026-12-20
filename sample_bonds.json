@@ -5,3 +5,4 @@
   {"id":"ZERO-3Y","description":"Zero-coupon bullet","face":100,"coupon":0,"settlement":"2026-12-20","maturity":"2029-12-20","frequency":1,"dayCount":"ACT/ACT","yield":0.038},
   {"id":"NEG-2Y","description":"Negative-yield edge case","face":100,"coupon":0.005,"settlement":"2026-12-20","maturity":"2028-12-20","frequency":1,"dayCount":"ACT/ACT","yield":-0.002}
 ]
+

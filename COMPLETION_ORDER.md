@@ -35,3 +35,4 @@ Priority is based on accessibility of **defensible inputs**, not perceived caree
 | 30 | Solvency II Market Risk Simulator | Asset-by-asset exposure and relevant regulatory inputs |
 
 Availability varies by geography, period, license, access and quality. Reorder projects if a stronger public dataset becomes available. Synthetic scenarios can demonstrate every method; they cannot establish real-world model performance.
+

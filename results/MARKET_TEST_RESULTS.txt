@@ -1,4 +1,0 @@
-PASS 91282CNX5 official auction price, accrual and implied yield tolerances
-PASS 91282CNT4 official auction price, accrual and implied yield tolerances
-PASS 912810UM8 official auction price, accrual and implied yield tolerances
-3 real-auction benchmark checks passed.
