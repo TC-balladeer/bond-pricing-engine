@@ -1,0 +1,23 @@
+[
+  {
+    "id": "91282CNX5", "description": "U.S. Treasury 5-year note",
+    "auctionDate": "2025-08-27", "settlement": "2025-09-02", "datedDate": "2025-08-31", "maturity": "2030-08-31",
+    "face": 100, "coupon": 0.03625, "frequency": 2, "dayCount": "ACT/ACT", "yield": 0.03724,
+    "reportedCleanPrice": 99.552219, "reportedAccruedPer1000": 0.20028,
+    "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20250827_3.pdf"
+  },
+  {
+    "id": "91282CNT4", "description": "U.S. Treasury 10-year note",
+    "auctionDate": "2025-08-06", "settlement": "2025-08-15", "datedDate": "2025-08-15", "maturity": "2035-08-15",
+    "face": 100, "coupon": 0.0425, "frequency": 2, "dayCount": "ACT/ACT", "yield": 0.04255,
+    "reportedCleanPrice": 99.959620, "reportedAccruedPer1000": 0,
+    "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20250806_2.pdf"
+  },
+  {
+    "id": "912810UM8", "description": "U.S. Treasury 30-year bond",
+    "auctionDate": "2025-08-07", "settlement": "2025-08-15", "datedDate": "2025-08-15", "maturity": "2055-08-15",
+    "face": 100, "coupon": 0.0475, "frequency": 2, "dayCount": "ACT/ACT", "yield": 0.04813,
+    "reportedCleanPrice": 99.005294, "reportedAccruedPer1000": 0,
+    "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20250807_3.pdf"
+  }
+]

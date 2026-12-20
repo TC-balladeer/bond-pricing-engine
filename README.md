@@ -11,11 +11,15 @@ A reproducible standalone fixed-income analytics project. This release extends t
   - `node tests.js` runs the validation suite.
 - Run the full batch again to restore the complete example outputs after a single-case run.
 
+## Real-market benchmark (added)
+
+Three actual U.S. Treasury auction results are now included in the separate **[market validation case study](MARKET_VALIDATION.md)**. The engine reproduces the 10- and 30-year published clean prices to six decimals and differs by only 0.000184 USD per 100 face for the off-coupon 5-year note. Run `node market_trial.js` to verify; actual auction presets are available in the dashboard.
+
 ## Research question
 How do coupon rates, maturity, settlement/accrual and the discount curve drive the value and interest-rate exposure of a plain fixed-rate bond? How accurately do duration and convexity approximate full repricing?
 
 ## Data provenance
-No external observations were needed. All sample contracts and the illustrative zero curve were deliberately constructed and are supplied in JSON. The contracts use a common hypothetical settlement of 20 December 2026; no security is identified, and the zero rates are not market observations. Treat results as a controlled numerical experiment, not value estimates for traded instruments.
+The baseline controlled experiment uses no external observations. All original sample contracts and the illustrative zero curve were deliberately constructed and are supplied in JSON. The contracts use a common hypothetical settlement of 20 December 2026; no security is identified, and the zero rates are not market observations. Treat results as a controlled numerical experiment, not value estimates for traded instruments.
 
 ## Methodology and units
 1. Generate regular coupon dates backwards from legal maturity, preserving end-of-month anchoring. Exclude coupons at or before settlement. No issue date is needed because only regular coupons are modeled.
@@ -58,3 +62,4 @@ Regular fixed-rate bullet bonds only, no callable, floating, inflation-linked, c
 
 ## Portfolio-ready description
 Built and tested a date-aware fixed-rate bond valuation and interest-rate risk engine; implemented clean/dirty pricing, YTM inversion, duration/convexity, DV01, curve-based z-spread and key-rate risk, and quantified shock approximation errors across five illustrative instruments. Verified 17 numerical and analytical checks. No claim of institutional deployment or live-price calibration.
+
