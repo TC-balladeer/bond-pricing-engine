@@ -70,6 +70,6 @@ Launch with `py -3.12 dashboard.py` (Windows) or `python3 dashboard.py` (macOS/L
 **Validation:** all 20 tests passed on Python 3.12.10. Dependencies: NumPy and Matplotlib, pinned in requirements.txt.
 
 ## Scope
-Regular fixed-rate bonds only; no irregular first/last coupons, callable instruments, default or liquidity modeling. The sample zero curve is synthetic. Rate shocks are hypothetical sensitivities, never realized trading outcomes. Earlier browser/JavaScript versions remain in Git history; Python is the canonical implementation.
+Regular fixed-rate bonds only; no irregular first/last coupons, callable instruments, default or liquidity modeling. The sample zero curve is synthetic. Rate shocks are hypothetical sensitivities, never realized trading outcomes. 
 
 
